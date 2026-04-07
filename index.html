@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Front-endSoftware Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="loader-cube">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face left"></div>
+                <div class="face right"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+            <p class="loading-text">Initializing Portfolio System...</p>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-brand">
+            <div class="logo-container">
+                <div class="logo-cube"></div>
+                <span class="logo-text">A.K</span>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link active"><span>01</span>Home</a>
+            <a href="#ceo" class="nav-link"><span>02</span> Vision</a>
+            <a href="#engineering" class="nav-link"><span>03</span>Engineering</a>
+            <a href="#projects" class="nav-link"><span>04</span>Projects</a>
+            <a href="#timeline" class="nav-link"><span>05</span>Journey</a>
+            <a href="#contact" class="nav-link"><span>06</span>Connect</a>
+        </div>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="view-toggle" id="viewToggle">
+                <span class="toggle-label">Front-End & UI UX Designer</span>
+                <div class="toggle-switch"></div>
+            </button>
+        </div>
+        <button class="menu-toggle">
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+        </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="content-wrapper">
+        <!-- Section 1: Hero -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-text">Front-end Dev · UI/UX · Backend · Software Engineer</span>
+                    <div class="badge-glow"></div>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Transforming</span>
+                    <span class="title-line">
+                        <span class="word-rotate">
+                            <span class="word">Vision</span>
+                            <span class="word">Plan</span>
+                            <span class="word">Ideas</span>
+                        </span>
+                        <span>into</span>
+                        <span class="highlight">Digital Reality</span>
+                    </span>
+                </h1>
+                <p class="hero-subtitle">
+                    Bridging executive leadership with cutting-edge technology to build 
+                    scalable solutions that drive business growth and innovation.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" id="exploreProjects">
+                        <span>Explore Portfolio</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary" id="connectBtn">
+                        <i class="fas fa-comment"></i>
+                        <span>Start Conversation</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-label">Projects Delivered</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="2">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                   
+                
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: CEO Vision -->
+        <section id="ceo" class="section ceo-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-number">02</span>
+                    <span>Strategic Leadership</span>
+                </h2>
+                <p class="section-subtitle">
+                    From vision to execution: Driving innovation through strategic decision-making
+                </p>
+            </div>
+            <div class="ceo-dashboard">
+                <div class="dashboard-grid">
+                    <div class="dashboard-card strategy-card">
+                        <div class="card-icon">
+                            <i class="fas fa-chess-king"></i>
+                        </div>
+                        <h3>Strategic Vision</h3>
+                        <p>Developing and executing business strategies that align technology with market opportunities.</p>
+                        <div class="strategy-metrics">
+                            <div class="metric">
+                                <span class="metric-value">+50%</span>
+                                <span class="metric-label">Revenue Growth</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">95%</span>
+                                <span class="metric-label">Strategy Success</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dashboard-card leadership-card">
+                        <div class="card-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h3>Team Leadership</h3>
+                        <p>Building and mentoring high-performance engineering and business teams.</p>
+                        <div class="leadership-stats">
+                            <div class="stat-bar">
+                                <span>Team Building</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="stat-bar">
+                                <span>Stakeholder Management</span>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dashboard-card innovation-card">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovation & Growth</h3>
+                        <p>Identifying market opportunities and driving product innovation.</p>
+                        <div class="innovation-list">
+                            <div class="innovation-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>5 Patents Filed</span>
+                            </div>
+                            <div class="innovation-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>3 Products Launched</span>
+                            </div>
+                            <div class="innovation-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>$50M+ Funding Raised</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Engineering Excellence -->
+        <section id="engineering" class="section engineering-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-number">03</span>
+                    <span>Technical Mastery</span>
+                </h2>
+                <p class="section-subtitle">
+                    Full-stack expertise with architecture-level thinking
+                </p>
+            </div>
+            <div class="tech-details">
+                <h3>Core Technologies</h3><br>
+                <div class="skills-circle-container">
+                    <div class="skill-badge"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                    <div class="skill-badge"><i class="fab fa-react"></i><span>React</span></div>
+                    <div class="skill-badge"><i class="fab fa-python"></i><span>Python</span></div>
+                    <div class="skill-badge"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                    <div class="skill-badge"><i class="fab fa-vuejs"></i><span>Vue.js</span></div>
+                    <div class="skill-badge"><i class="fab fa-angular"></i><span>Angular</span></div>
+                    <div class="skill-badge"><i class="fab fa-docker"></i><span>Docker</span></div>
+                    <div class="skill-badge"><i class="fab fa-aws"></i><span>AWS</span></div>
+                    <div class="skill-badge"><i class="fab fa-github"></i><span>GitHub</span></div>
+                    <div class="skill-badge"><i class="fas fa-database"></i><span>PostgreSQL</span></div>
+                    <div class="skill-badge"><i class="fas fa-server"></i><span>Backend</span></div>
+                    <div class="skill-badge"><i class="fas fa-cube"></i><span>Three.js</span></div>
+                    <div class="skill-badge"><i class="fab fa-git-alt"></i><span>Git</span></div>
+                    <div class="skill-badge"><i class="fas fa-code"></i><span>TypeScript</span></div>
+                    <div class="skill-badge"><i class="fab fa-golang"></i><span>Go</span></div>
+                </div>
+                <div class="tech-stack">
+                        <div class="tech-category">
+                            <h4>Frontend Architecture</h4>
+                            <div class="tech-items">
+                                <span class="tech-item">React/Next.js</span>
+                                <span class="tech-item">Vue/Nuxt.js</span>
+                                <span class="tech-item">TypeScript</span>
+                                <span class="tech-item">Three.js/WebGL</span>
+                            </div>
+                        </div>
+                        <div class="tech-category">
+                            <h4>Backend Systems</h4>
+                            <div class="tech-items">
+                                <span class="tech-item">Node.js</span>
+                                <span class="tech-item">Python/Django</span>
+                                <span class="tech-item">Go</span>
+                                <span class="tech-item">PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="tech-category">
+                            <h4>Cloud & DevOps</h4>
+                            <div class="tech-items">
+                                <span class="tech-item">AWS/Azure</span>
+                                <span class="tech-item">Docker/K8s</span>
+                                <span class="tech-item">Terraform</span>
+                                <span class="tech-item">CI/CD Pipelines</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Projects Gallery -->
+        <section id="projects" class="section projects-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-number">04</span>
+                    <span>Project Portfolio</span>
+                </h2>
+                <p class="section-subtitle">
+                    Selected projects showcasing technical and leadership excellence
+                </p>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ceo">CEO-Led</button>
+                <button class="filter-btn" data-filter="engineering">Engineering</button>
+                <button class="filter-btn" data-filter="startup">Startup</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Section 5: Timeline -->
+        <section id="timeline" class="section timeline-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-number">05</span>
+                    <span>Career Journey</span>
+                </h2>
+                <p class="section-subtitle">
+                    15 years of growth from engineer to executive
+                </p>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-path"></div>
+                <div class="timeline-milestones">
+                    <!-- Milestones will be added by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Contact -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-number">06</span>
+                    <span>Let's Connect</span>
+                </h2>
+                <p class="section-subtitle">
+                    Ready to discuss opportunities, partnerships, or innovative ideas
+                </p>
+            </div>
+            <div class="contact-portal">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required>
+                            <div class="input-highlight"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                            <div class="input-highlight"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject">
+                                <option value="project">Project Inquiry</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="advisor">Advisor Role</option>
+                                <option value="speaking">Speaking Engagement</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="input-highlight"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required></textarea>
+                            <div class="input-highlight"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>anask600095@gmail.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>03700599064</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>https://www.linkedin.com/in/anas-khan-05994a227/</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>https://github.com/anask600095-crypto</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-cube"></div>
+                <span>Anas Ahmed Khan</span>
+            </div>
+            <p class="footer-quote">
+                "Architecting the future by bridging visionary leadership with technical excellence."
+            </p>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/anas-khan-05994a227/" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/anask600095-crypto" class="social-link"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="copyright">© 2024 Anas Ahmed Khan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="three-app.js"></script>
+</body>
+</html>

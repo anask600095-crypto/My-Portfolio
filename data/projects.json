@@ -1,0 +1,29 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Enterprise AI Platform",
+      "description": "Led development of an AI-powered analytics platform serving Fortune 500 companies.",
+      "tags": ["AI", "Machine Learning", "Scalability", "Cloud"],
+      "category": "ceo",
+      "year": "2022",
+      "metrics": {
+        "scale": "Enterprise",
+        "users": "10K+",
+        "revenue": "$5M ARR",
+        "performance": "99.9% uptime"
+      },
+      "technologies": ["React", "Node.js", "Python", "TensorFlow", "AWS"],
+      "color": "#2563eb",
+      "details": {
+        "challenge": "Building scalable AI infrastructure for large enterprises",
+        "solution": "Microservices architecture with real-time processing",
+        "results": [
+          "Reduced processing time by 80%",
+          "Scaled to handle 1M+ requests daily",
+          "Achieved 99.9% uptime SLA"
+        ]
+      }
+    }
+  ]
+}
